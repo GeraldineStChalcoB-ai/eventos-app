@@ -1,0 +1,58 @@
+{
+  "eventos": [
+    {
+      "id": "1",
+      "titulo": "Conferencia de Inteligencia Artificial",
+      "tipo": "Conferencia",
+      "fecha": "2026-12-15",
+      "lugar": "Auditorio principal",
+      "cupos": 100
+    },
+    {
+      "id": "2",
+      "titulo": "Taller de React",
+      "tipo": "Taller",
+      "fecha": "2026-12-18",
+      "lugar": "Laboratorio 3",
+      "cupos": 30
+    }
+  ],
+  "participantes": [
+    {
+      "id": "1",
+      "nombre": "Rocio Baldeon",
+      "correo": "Rocio@gmail.com",
+      "rol": "Estudiante"
+    },
+    {
+      "nombre": "Estrella Sihues",
+      "correo": "estrella@gmail.com",
+      "rol": "Estudiante",
+      "id": "5Uq9csS2aTM"
+    },
+    {
+      "nombre": "Geraldine Chalco",
+      "correo": "70325571@continental.edu.pe",
+      "rol": "Estudiante",
+      "id": "n5o-sTVrj58"
+    }
+  ],
+  "inscripciones": [
+    {
+      "eventoId": "1",
+      "participanteId": "1",
+      "id": "FqRT2Je5Kls"
+    },
+    {
+      "eventoId": "2",
+      "participanteId": "5Uq9csS2aTM",
+      "id": "5tIBfJ9vHY0"
+    },
+    {
+      "eventoId": "1",
+      "participanteId": "n5o-sTVrj58",
+      "id": "83GYngkAIgY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
